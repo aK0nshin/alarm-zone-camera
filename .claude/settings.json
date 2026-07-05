@@ -1,0 +1,31 @@
+{
+  "enabledPlugins": {
+    "engineering-skills@claude-code-skills": true,
+    "engineering-advanced-skills@claude-code-skills": true,
+    "embedded-hardware-core@claude-code-skills": true,
+    "embedded-advanced-skills@claude-code-skills": true,
+    "platformio-automation@claude-code-skills": true,
+    "wokwi-virtual-hardware@claude-code-skills": true,
+    "wokwi-custom-chips-api@claude-code-skills": true,
+    "hardware-registers-avresp@claude-code-skills": true,
+    "peripheral-drivers-mcp@claude-code-skills": true,
+    "low-power-optimization@claude-code-skills": true
+  },
+  "pluginSettings": {
+    "platformio-automation": {
+      "autoCompileCheck": true,
+      "preferredFramework": "arduino",
+      "strictLinter": "clang-tidy"
+    },
+    "wokwi-virtual-hardware": {
+      "syncDiagramOnCodeChange": true,
+      "vcdWaveformAnalysis": true,
+      "customChipsC99": true
+    },
+    "embedded-hardware-core": {
+      "cppStandard": "c++17",
+      "allowDynamicMemory": false,
+      "optimizationLevel": "-Os"
+    }
+  }
+}
